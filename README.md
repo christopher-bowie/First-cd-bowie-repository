@@ -1,5 +1,3 @@
 # First-cd-bowie-repository
-
-Print coins
-localvariable coins
-Print coins = (anyamount)
+name: Christopher Delgado
+Student ID: 2306666
