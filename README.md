@@ -1,2 +1,5 @@
 # First-cd-bowie-repository
-first repository I made
+
+Print coins
+localvariable coins
+Print coins = (anyamount)
